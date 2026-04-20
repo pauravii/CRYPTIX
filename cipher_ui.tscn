@@ -1,0 +1,58 @@
+[gd_scene load_steps=2 format=3 uid="uid://dkjnhm5tv4jxu"]
+
+[ext_resource type="Script" uid="uid://b3n2s2exd1bqf" path="res://Levels/cipher_ui.gd" id="1_xlrjx"]
+
+[node name="Cipher UI" type="CanvasLayer"]
+process_mode = 3
+script = ExtResource("1_xlrjx")
+
+[node name="Panel" type="Panel" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="QuestionLabel" type="Label" parent="Panel"]
+layout_mode = 1
+anchors_preset = -1
+offset_left = 157.0
+offset_top = 40.0
+offset_right = 306.0
+offset_bottom = 78.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AnswerInput" type="LineEdit" parent="Panel"]
+layout_mode = 0
+offset_left = 127.0
+offset_top = 117.0
+offset_right = 340.0
+offset_bottom = 148.0
+placeholder_text = "Enter Answer"
+alignment = 1
+
+[node name="SubmitButton" type="Button" parent="Panel"]
+layout_mode = 0
+offset_left = 150.0
+offset_top = 182.0
+offset_right = 213.0
+offset_bottom = 213.0
+text = "Submit"
+
+[node name="FeedbackLabel" type="Label" parent="Panel"]
+layout_mode = 0
+offset_left = 163.0
+offset_top = 151.0
+offset_right = 297.0
+offset_bottom = 174.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CancelButton" type="Button" parent="Panel"]
+layout_mode = 0
+offset_left = 246.0
+offset_top = 181.0
+offset_right = 308.0
+offset_bottom = 214.0
+text = "Cancel"

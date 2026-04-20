@@ -1,0 +1,86 @@
+[gd_scene load_steps=9 format=3 uid="uid://340tvo0538m4"]
+
+[ext_resource type="Script" uid="uid://c5iq0qj3ju2df" path="res://pause_menu.gd" id="1_nwcfo"]
+[ext_resource type="Texture2D" uid="uid://cilwilqdl5vn6" path="res://Assets/RESUME_BUTTON.png" id="2_05uyy"]
+[ext_resource type="FontFile" uid="uid://celyjl402aptn" path="res://Assets/04B_30__.TTF" id="2_p81d2"]
+[ext_resource type="Texture2D" uid="uid://c5gjygvt1nid8" path="res://Assets/QUIT_BUTTON.png" id="3_p81d2"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2nc7s"]
+bg_color = Color(0.933333, 0.419608, 0.243137, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_05uyy"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_d3xb4"]
+bg_color = Color(0.933333, 0.419608, 0.243137, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p81d2"]
+
+[node name="PauseMenu" type="CanvasLayer"]
+script = ExtResource("1_nwcfo")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -292.0
+offset_top = -177.0
+offset_right = -252.0
+offset_bottom = -137.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(15.0388, 8.03882)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 2
+color = Color(0.180005, 0.180005, 0.180005, 0.737255)
+
+[node name="Label" type="Label" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -116.0
+offset_top = -91.0
+offset_right = 34.0
+offset_bottom = -68.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.60601, 1.65557)
+theme_override_fonts/font = ExtResource("2_p81d2")
+text = "Game Paused"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+anchors_preset = -1
+anchor_left = 0.490104
+anchor_top = 0.491667
+anchor_right = 0.495833
+anchor_bottom = 0.496296
+offset_left = -57.0001
+offset_top = -17.0001
+offset_right = 1940.0
+offset_bottom = 1084.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.0649769, 0.0618238)
+theme_override_constants/separation = 200
+alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="ResumeButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/hover = SubResource("StyleBoxFlat_2nc7s")
+theme_override_styles/normal = SubResource("StyleBoxFlat_05uyy")
+icon = ExtResource("2_05uyy")
+
+[node name="QuitButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/hover = SubResource("StyleBoxFlat_d3xb4")
+theme_override_styles/normal = SubResource("StyleBoxFlat_p81d2")
+icon = ExtResource("3_p81d2")

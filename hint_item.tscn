@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://b7l6e1g0bfc4y"]
+
+[ext_resource type="Script" uid="uid://brnyuin07wvmq" path="res://hint_item.gd" id="1_3q2xo"]
+[ext_resource type="Texture2D" uid="uid://dpnb5qnm24lof" path="res://Assets/key-removebg-preview.png" id="2_ixl7c"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_evjyi"]
+radius = 8.3176
+height = 41.9334
+
+[node name="HintItem" type="Area2D"]
+script = ExtResource("1_3q2xo")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-1, 1)
+scale = Vector2(0.09736, 0.0993813)
+texture = ExtResource("2_ixl7c")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-1, -4.76837e-07)
+scale = Vector2(0.841589, 0.810809)
+shape = SubResource("CapsuleShape2D_evjyi")
